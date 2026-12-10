@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-cohere
-  version: "0.63.1"
+  version: "0.64.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_cohere-${{ version }}.tar.gz
-  sha256: 2c935a9645ab991f376970992b385dc3702bb751889e8715cdac76cf413a253f
+  sha256: ae8347c99ddc0f1695a81638099354257e0949b6ed68122e4892e646b206ef15
 
 build:
   number: 0
